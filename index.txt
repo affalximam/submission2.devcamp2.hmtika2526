@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMBA-TECH | AI, Automation & Custom Web Solutions</title>
+</head>
+<body>
+
+    <header>
+        <img src="https://amba-tech-affalximam.vercel.app/logo.png" alt="Logo AMBA-TECH">
+        <h1>AMBA-TECH</h1>
+        <p>AI-Driven Automation Innovation</p>
+        <nav>
+            <ul>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#industries">Industries</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="hero">
+            <article>
+                <h2>AI-Driven Automation Innovation</h2>
+                <p>Transform your business with cutting-edge AI and automation solutions.</p>
+                <p>
+                    <a href="#contact">Get Started</a> |
+                    <a href="#about">Learn More</a>
+                </p>
+            </article>
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+
+            <article>
+                <h3>AI Solutions</h3>
+                <p>Custom AI models</p>
+            </article>
+
+            <article>
+                <h3>Machine Learning</h3>
+                <p>Advanced ML algorithms</p>
+            </article>
+
+            <article>
+                <h3>Bot Automation</h3>
+                <p>Automation workflows</p>
+            </article>
+
+            <article>
+                <h3>Web Applications</h3>
+                <p>Scalable systems</p>
+            </article>
+        </section>
+
+        <section id="about">
+            <h2>About AMBA-TECH</h2>
+            <article>
+                <p>
+                    AMBA-TECH is a technology-focused software house specializing in AI,
+                    Machine Learning, Bot Automation, and scalable Web Applications.
+                </p>
+            </article>
+
+            <aside>
+                <h3>Our Vision</h3>
+                <p>To become a leading AI-driven automation innovator, delivering global impact from Indonesia.</p>
+
+                <h3>Our Mission</h3>
+                <p>Build efficient, scalable digital solutions that help businesses optimize processes using AI and automation.</p>
+            </aside>
+
+            <p>
+                <a href="#contact">Work With Us</a> |
+                <a href="#services">Learn More</a>
+            </p>
+        </section>
+
+        <section id="industries">
+            <h2>Industries We Serve</h2>
+            <p>We deliver AI-powered solutions across multiple industries, helping organizations transform digitally and scale efficiently.</p>
+
+            <article>
+                <h3>Education</h3>
+                <p>EdTech platforms, LMS, AI-assisted learning</p>
+            </article>
+
+            <article>
+                <h3>Retail</h3>
+                <p>POS systems, demand prediction, automation</p>
+            </article>
+
+            <article>
+                <h3>Logistics</h3>
+                <p>Tracking systems, route optimization</p>
+            </article>
+
+            <article>
+                <h3>Creative</h3>
+                <p>Digital tools, content & workflow automation</p>
+            </article>
+
+            <article>
+                <h3>Government</h3>
+                <p>Digital services, data-driven systems</p>
+            </article>
+        </section>
+
+        <section id="pricing">
+            <h2>Pricing Plans</h2>
+            <p>One pricing structure for AI Solutions, Machine Learning, Bot Automation, and Web Applications.</p>
+
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Paket</th>
+                        <th>Tipe</th>
+                        <th>Deskripsi</th>
+                        <th>Fitur</th>
+                        <th>Harga Mulai Dari</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Starter</td>
+                        <td>Self Host</td>
+                        <td>Untuk internal tools & tim teknis dengan infrastruktur sendiri</td>
+                        <td>
+                            Basic AI / Logic Implementation, Bot Automation Flow,
+                            Simple Web Application, Source Code & Deployment Guide
+                        </td>
+                        <td>IDR 300.000</td>
+                    </tr>
+                    <tr>
+                        <td>Professional (Most Popular)</td>
+                        <td>Apps Only</td>
+                        <td>Terbaik untuk startup dan produk MVP</td>
+                        <td>
+                            Custom AI Solutions, Machine Learning Integration,
+                            Automation Workflow & Bot, Optimized Web Application
+                        </td>
+                        <td>IDR 500.000</td>
+                    </tr>
+                    <tr>
+                        <td>Enterprise</td>
+                        <td>Apps + Hosting</td>
+                        <td>Solusi production-ready dan fully managed</td>
+                        <td>
+                            Advanced AI & Model Integration, ML Optimization & Monitoring,
+                            Full Automation System, Scalable Web App + Hosting
+                        </td>
+                        <td>IDR 800.000</td>
+                    </tr>
+                    <tr>
+                        <td>Custom Web App</td>
+                        <td>Self Host</td>
+                        <td>Aplikasi web custom yang di-deploy di server sendiri</td>
+                        <td>
+                            Custom Web Application, Clean & Structured Codebase,
+                            Self Hosting Deployment Guide, Basic Security Setup
+                        </td>
+                        <td>IDR 300.000</td>
+                    </tr>
+                    <tr>
+                        <td>Custom Web App</td>
+                        <td>Apps + Hosting</td>
+                        <td>Aplikasi web fully managed lengkap dengan hosting</td>
+                        <td>
+                            Custom Web Application, Hosting, Domain & SSL (Monthly),
+                            Production Deployment, Basic Maintenance & Support
+                        </td>
+                        <td>IDR 600.000</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>
+                *Pricing may vary depending on AI complexity, ML models, automation flow, and system scale.<br>
+                *Custom Web App package does not include AI, Machine Learning, or automation features.
+            </p>
+        </section>
+
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <details>
+                <summary>Apa perbedaan paket Starter, Professional, dan Enterprise?</summary>
+                <p>Starter cocok untuk self-hosting dengan tim teknis sendiri, Professional untuk startup/MVP dengan aplikasi saja, sedangkan Enterprise sudah termasuk hosting dan sistem otomasi penuh yang production-ready.</p>
+            </details>
+
+            <details>
+                <summary>Apakah paket Custom Web App termasuk fitur AI?</summary>
+                <p>Tidak. Paket Custom Web App khusus untuk pengembangan web non-AI seperti company profile, dashboard, dan sistem internal. Untuk fitur AI, silakan pilih paket Starter, Professional, atau Enterprise.</p>
+            </details>
+
+            <details>
+                <summary>Berapa lama waktu respon dari tim AMBA-TECH?</summary>
+                <p>Kami biasanya merespon dalam waktu 24 jam pada hari kerja melalui WhatsApp, LinkedIn, atau Instagram.</p>
+            </details>
+
+            <details>
+                <summary>Industri apa saja yang bisa dilayani AMBA-TECH?</summary>
+                <p>Kami melayani berbagai industri termasuk Education, Retail, Logistics, Creative, dan Government dengan solusi AI dan otomasi yang disesuaikan.</p>
+            </details>
+        </section>
+
+        <section id="contact">
+            <h2>Get in Touch</h2>
+            <p>Contact AMBA-TECH to discuss your project, from custom web applications to AI-driven solutions.</p>
+
+            <aside>
+                <h3>Kontak Kami</h3>
+                <ul>
+                    <li>WhatsApp (ID): <a href="https://wa.me/6285973170278">+62 859-7317-0278</a> — Fast response for local inquiries</li>
+                    <li>LinkedIn: <a href="https://www.linkedin.com/company/amba-techid/">AMBA-TECH</a> — Company profile & professional updates</li>
+                    <li>Instagram: <a href="https://instagram.com/amba.techid">@amba.techid</a> — Portfolio, updates & insights</li>
+                </ul>
+                <p>We typically respond within 24 hours on business days.</p>
+            </aside>
+
+            <h3>Form Pendaftaran / Konsultasi Proyek</h3>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Data Diri</legend>
+
+                    <label for="nama">Nama Lengkap:</label><br>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+                    <br><br>
+
+                    <label for="email">Alamat Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                    <br><br>
+
+                    <label for="telepon">Nomor Telepon / WhatsApp:</label><br>
+                    <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx" required>
+                    <br><br>
+
+                    <label for="tanggal">Tanggal Konsultasi yang Diinginkan:</label><br>
+                    <input type="date" id="tanggal" name="tanggal" required>
+                    <br><br>
+
+                    <label for="paket">Pilih Paket Layanan:</label><br>
+                    <select id="paket" name="paket" required>
+                        <option value="">-- Pilih Paket --</option>
+                        <option value="starter">Starter (Self Host) - IDR 300.000</option>
+                        <option value="professional">Professional (Apps Only) - IDR 500.000</option>
+                        <option value="enterprise">Enterprise (Apps + Hosting) - IDR 800.000</option>
+                        <option value="webapp-selfhost">Custom Web App (Self Host) - IDR 300.000</option>
+                        <option value="webapp-hosting">Custom Web App (Apps + Hosting) - IDR 600.000</option>
+                    </select>
+                    <br><br>
+
+                    <p>Metode Kontak yang Diinginkan:</p>
+                    <input type="radio" id="kontak-wa" name="metode_kontak" value="whatsapp" required>
+                    <label for="kontak-wa">WhatsApp</label><br>
+
+                    <input type="radio" id="kontak-email" name="metode_kontak" value="email" required>
+                    <label for="kontak-email">Email</label><br>
+
+                    <input type="radio" id="kontak-linkedin" name="metode_kontak" value="linkedin" required>
+                    <label for="kontak-linkedin">LinkedIn</label>
+                    <br><br>
+
+                    <label for="pesan">Deskripsi Proyek / Kebutuhan:</label><br>
+                    <textarea id="pesan" name="pesan" placeholder="Ceritakan kebutuhan AI, ML, automation, atau web application Anda..." rows="5" cols="40"></textarea>
+                    <br><br>
+
+                    <button type="submit">Kirim Pendaftaran</button>
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2025 AMBA-TECH. All rights reserved. By Imam Nurfalah</p>
+        <nav>
+            <a href="#services">Services</a> |
+            <a href="#about">About</a> |
+            <a href="#industries">Industries</a> |
+            <a href="#pricing">Pricing</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </footer>
+
+</body>
+</html>
